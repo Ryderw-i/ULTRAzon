@@ -1,0 +1,62 @@
+header {
+    height: 130px;
+    background-color: black;
+    color: rgb(143, 0, 0);
+    display: grid;
+}
+
+.header {
+    display: grid;
+    gap: 250px;
+    grid-template-columns: 130px 65px 170px 40px;
+    align-items: center;
+}
+
+.logo {
+    width: 150px;
+    height: 130px;
+    border-radius: 0px;
+}
+
+.location {
+    display: grid;
+    align-content: center;
+}
+
+.location img {
+    height: 40px;
+}
+
+.searchform {
+    display: grid;
+    grid-template-columns: 150px 20px;
+    border-color: rgb(143, 0, 0);
+    margin-bottom: 55px;
+}
+
+.searchbox {
+    border-radius: 0px;
+}
+
+button.searchbutton {
+    border-radius: 0px;
+    width: 30px;
+    height: 30px;
+}
+
+.carta {
+    text-align: center;
+}
+
+.carta:link {
+    color: rgb(143, 0, 0);
+    text-decoration: none;
+}
+
+main {
+    background-color: black;
+}
+
+footer {
+    background-color: black;
+}
