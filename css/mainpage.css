@@ -119,3 +119,13 @@
     padding-top: 50px;
     padding-bottom: 50px;
 }
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.footer:link {
+    color: gray;
+    text-decoration: none;
+}
